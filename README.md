@@ -3,7 +3,7 @@
 A retrieval-augmented chatbot that answers questions using the configured
 options-chain documentation page. It loads the page, splits it into chunks,
 creates an in-memory Chroma index, and asks a Groq chat model to answer from
-the retrieved context.
+the retrieved context. 
 
 ## Requirements
 
